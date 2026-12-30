@@ -1436,7 +1436,13 @@ export function Workspace({
                     <span className="local-dot" /> DESIGN.md{" "}
                     <span>MARKDOWN</span>
                   </div>
-                  <pre>{markdown}</pre>
+                  <pre
+                    tabIndex={0}
+                    role="region"
+                    aria-label="DESIGN.md プレビュー"
+                  >
+                    {markdown}
+                  </pre>
                 </div>
                 <p className="muted export-note">
                   一括 ZIP には DTCG トークン、React テンプレート、3画面の
@@ -1779,7 +1785,12 @@ function PreviewArea({
           ))}
         </div>
       </div>
-      <div className={`preview-stage viewport-${width}`}>
+      <div
+        className={`preview-stage viewport-${width}`}
+        tabIndex={0}
+        role="region"
+        aria-label="画面プレビュー（左右キーでスクロール）"
+      >
         <PreviewFrame
           design={design}
           screen={screen}

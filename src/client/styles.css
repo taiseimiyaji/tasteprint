@@ -152,7 +152,7 @@ svg {
 .nav-label {
   font-size: 11px;
   font-weight: 600;
-  color: #9a9e92;
+  color: var(--muted);
   letter-spacing: 1.5px;
   padding: 0 13px;
   margin-bottom: 12px;
@@ -212,11 +212,11 @@ svg {
   border-top: 1px solid var(--line);
   padding: 17px 9px;
   font-size: 12px;
-  color: #858d7c;
+  color: var(--muted);
 }
 .version {
   margin-left: auto;
-  color: #abb09f;
+  color: var(--muted);
   font-size: 11px;
 }
 .local-dot,
@@ -249,7 +249,7 @@ svg {
   display: flex;
   align-items: center;
   gap: 14px;
-  color: #94998e;
+  color: var(--muted);
   font-size: 13px;
 }
 .topbar > div > span {
@@ -266,7 +266,7 @@ svg {
   align-items: center;
   gap: 6px;
   font-size: 12px;
-  color: #909788 !important;
+  color: var(--muted) !important;
 }
 .save-error {
   color: #ac553d !important;
@@ -356,7 +356,7 @@ svg {
 .eyebrow {
   font-size: 9px;
   letter-spacing: 2px;
-  color: #929987;
+  color: var(--muted);
   font-weight: 600;
   margin-bottom: 8px;
 }
@@ -372,7 +372,7 @@ svg {
 }
 .page-heading p {
   font-size: 13px;
-  color: #8e9685;
+  color: var(--muted);
   margin-top: 9px;
 }
 .pill {
@@ -383,7 +383,7 @@ svg {
   border-radius: 4px;
   padding: 4px 8px;
   font-size: 11px;
-  color: #818d73;
+  color: var(--muted);
   white-space: nowrap;
   background: #fafcf6;
 }
@@ -397,7 +397,7 @@ svg {
 .foundation-tabs > button {
   padding: 12px 0 13px;
   font-size: 13px;
-  color: #959b8c;
+  color: var(--muted);
   position: relative;
   white-space: nowrap;
 }
@@ -427,7 +427,7 @@ svg {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  color: #6f7965;
+  color: var(--muted);
   font-size: 13px;
   margin-bottom: 19px;
 }
@@ -435,7 +435,7 @@ svg {
   font-family: monospace;
   font-size: 9px;
   letter-spacing: 1px;
-  color: #a3aa98;
+  color: var(--muted);
 }
 .palette-row {
   display: grid;
@@ -536,12 +536,12 @@ svg {
   font-family: "Noto Sans JP", sans-serif;
   font-size: 11px;
   font-weight: 400;
-  color: #a1a895;
+  color: var(--muted);
   margin-left: 9px;
 }
 .live-label {
   font-size: 9px;
-  color: #8a977a;
+  color: var(--muted);
   display: flex;
   align-items: center;
   gap: 6px;
@@ -567,7 +567,7 @@ svg {
 .preview-toolbar button {
   font-size: 11px;
   padding: 4px 10px;
-  color: #929c85;
+  color: var(--muted);
   border-radius: 3px;
 }
 .preview-toolbar button.selected {
@@ -600,7 +600,7 @@ svg {
   align-items: center;
   gap: 7px;
   font-size: 11px;
-  color: #a1a992;
+  color: var(--muted);
   margin-top: 11px;
 }
 .preview-note a {
@@ -608,7 +608,7 @@ svg {
   align-items: center;
   gap: 6px;
   margin-left: auto;
-  color: #7c8b6c;
+  color: var(--muted);
   white-space: nowrap;
 }
 .page-footer {
@@ -619,7 +619,7 @@ svg {
   border-top: 1px solid var(--line);
   font-size: 8px;
   letter-spacing: 1px;
-  color: #a9b09d;
+  color: var(--muted);
 }
 .page-footer > span:last-child {
   letter-spacing: 0;
@@ -658,11 +658,11 @@ svg {
   gap: 6px;
   margin: 13px 20px 0;
   font-size: 9px;
-  color: #8e9980;
+  color: var(--muted);
 }
 .connection-status > span:last-child {
   margin-left: auto;
-  color: #a9b09e;
+  color: var(--muted);
 }
 .conversation-content {
   padding: 29px 22px 20px;
@@ -689,12 +689,12 @@ svg {
 .conversation-content > p {
   font-size: 13px;
   line-height: 2.1;
-  color: #929b87;
+  color: var(--muted);
 }
 .context-label {
   font-size: 9px;
   letter-spacing: 1.5px;
-  color: #9ca78c;
+  color: var(--muted);
   display: block;
   margin-top: 29px;
   margin-bottom: 9px;
@@ -706,14 +706,14 @@ svg {
   border: 1px solid #e5eada;
   border-radius: 5px;
   padding: 11px;
-  color: #71845b;
+  color: var(--muted);
   font-size: 13px;
   background: #f3f6ec;
 }
 .context-box small {
   display: block;
   font-size: 9px;
-  color: #9ca78d;
+  color: var(--muted);
   margin-top: 2px;
 }
 .companion-message {
@@ -725,12 +725,12 @@ svg {
   gap: 6px;
   font-size: 12px;
   font-weight: 500;
-  color: #768960;
+  color: var(--muted);
 }
 .companion-message p {
   font-size: 12px;
   line-height: 2.1;
-  color: #8f9a81;
+  color: var(--muted);
   margin-top: 9px;
 }
 .suggested-prompts {
@@ -748,7 +748,7 @@ svg {
   justify-content: space-between;
   padding: 8px 10px;
   font-size: 11px;
-  color: #839571;
+  color: var(--muted);
   background: #fff;
 }
 .suggested-prompts button:hover {
@@ -783,7 +783,7 @@ svg {
 }
 .conversation-input form span {
   font-size: 8px;
-  color: #b0b8a4;
+  color: var(--muted);
 }
 .conversation-input button {
   width: 26px;
@@ -796,7 +796,7 @@ svg {
 }
 .conversation-input > p {
   text-align: center;
-  color: #aab29e;
+  color: var(--muted);
   font-size: 9px;
   margin: 8px 0;
 }
@@ -887,7 +887,7 @@ svg {
 .range-control strong small {
   font-size: 13px;
   margin-left: 4px;
-  color: #a0a892;
+  color: var(--muted);
 }
 .range-control input {
   width: 100%;
@@ -897,7 +897,7 @@ svg {
   display: flex;
   justify-content: space-between;
   font-size: 12px;
-  color: #99a288;
+  color: var(--muted);
 }
 .property-editor {
   min-height: 184px;
@@ -956,7 +956,7 @@ svg {
   background: #f5f7ef;
   border-radius: 6px;
   padding: 17px 18px;
-  color: #7c8b6a;
+  color: var(--muted);
   margin-bottom: 25px;
 }
 .intro-strip p {
@@ -965,7 +965,7 @@ svg {
 .intro-strip small {
   display: block;
   font-size: 11px;
-  color: #9ca68f;
+  color: var(--muted);
   margin-top: 5px;
 }
 .reference-form {
@@ -1132,7 +1132,7 @@ svg {
   justify-content: space-between;
   margin-top: 25px;
   font-size: 12px;
-  color: #97a28b;
+  color: var(--muted);
 }
 .taste-progress {
   display: flex;
@@ -1165,7 +1165,7 @@ svg {
 }
 .taste-heading p {
   font-size: 13px;
-  color: #929d85;
+  color: var(--muted);
 }
 .taste-options {
   display: grid;
@@ -1570,7 +1570,7 @@ svg {
   margin-top: 5px;
 }
 .muted {
-  color: #9aa68d;
+  color: var(--muted);
   font-size: 12px;
 }
 .export-banner {
@@ -1593,7 +1593,7 @@ svg {
 }
 .export-banner p {
   font-size: 12px;
-  color: #95a285;
+  color: var(--muted);
 }
 .export-actions {
   display: flex;
@@ -1618,7 +1618,7 @@ svg {
   margin-left: auto;
   font-size: 9px;
   letter-spacing: 1px;
-  color: #9ca98e;
+  color: var(--muted);
 }
 .code-preview pre {
   font-family: monospace;
@@ -1626,7 +1626,7 @@ svg {
   line-height: 1.9;
   margin: 0;
   padding: 20px;
-  color: #748566;
+  color: var(--muted);
   max-height: 480px;
   overflow: auto;
   white-space: pre-wrap;
@@ -2972,9 +2972,15 @@ svg {
 
 /* One application frame for shared taste, projects, and every design screen. */
 .app-shell {
+  /* Host metadata must remain readable without changing preview/export tokens. */
+  --muted: #59654f;
   display: flex;
   align-items: flex-start;
   min-height: 100dvh;
+}
+.app-shell [role="region"][tabindex="0"]:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: -3px;
 }
 .app-shell > .app-sidebar {
   width: 224px;
@@ -3034,7 +3040,7 @@ svg {
   margin: 12px 0;
   font-size: 12px;
   line-height: 1.8;
-  color: #727b69;
+  color: var(--muted);
 }
 .app-sidebar .sidebar-note {
   padding-top: 24px;
@@ -3059,7 +3065,7 @@ svg {
   margin-bottom: 12px;
 }
 .projects-page > p {
-  color: #727b69;
+  color: var(--muted);
 }
 .projects-page > form > h2:first-child {
   margin-top: 0;
