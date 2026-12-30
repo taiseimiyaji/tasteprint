@@ -1,0 +1,102 @@
+[
+  {
+    "screen": "projects",
+    "width": 1440,
+    "violations": []
+  },
+  {
+    "screen": "profile",
+    "width": 1440,
+    "violations": []
+  },
+  {
+    "screen": "overview",
+    "width": 1440,
+    "violations": []
+  },
+  {
+    "screen": "inspiration",
+    "width": 1440,
+    "violations": []
+  },
+  {
+    "screen": "foundation",
+    "width": 1440,
+    "violations": []
+  },
+  {
+    "screen": "components",
+    "width": 1440,
+    "violations": []
+  },
+  {
+    "screen": "patterns",
+    "width": 1440,
+    "violations": []
+  },
+  {
+    "screen": "preview",
+    "width": 1440,
+    "violations": []
+  },
+  {
+    "screen": "review",
+    "width": 1440,
+    "violations": []
+  },
+  {
+    "screen": "export",
+    "width": 1440,
+    "violations": []
+  },
+  {
+    "screen": "projects",
+    "width": 390,
+    "violations": []
+  },
+  {
+    "screen": "profile",
+    "width": 390,
+    "violations": []
+  },
+  {
+    "screen": "overview",
+    "width": 390,
+    "violations": []
+  },
+  {
+    "screen": "inspiration",
+    "width": 390,
+    "violations": []
+  },
+  {
+    "screen": "foundation",
+    "width": 390,
+    "violations": []
+  },
+  {
+    "screen": "components",
+    "width": 390,
+    "violations": []
+  },
+  {
+    "screen": "patterns",
+    "width": 390,
+    "violations": []
+  },
+  {
+    "screen": "preview",
+    "width": 390,
+    "violations": []
+  },
+  {
+    "screen": "review",
+    "width": 390,
+    "violations": []
+  },
+  {
+    "screen": "export",
+    "width": 390,
+    "violations": []
+  }
+]

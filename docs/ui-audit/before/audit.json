@@ -1,0 +1,2214 @@
+[
+  {
+    "screen": "projects",
+    "width": 1440,
+    "violations": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.49 (foreground color: #9a9e92, background color: #f4f5ee, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".nav-label"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.02 (foreground color: #727b69, background color: #f4f5ee, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".sidebar-guidance > p:nth-child(2)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.02 (foreground color: #727b69, background color: #f4f5ee, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".sidebar-guidance > p:nth-child(3)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.13 (foreground color: #858d7c, background color: #f4f5ee, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".sidebar-bottom"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.02 (foreground color: #abb09f, background color: #f4f5ee, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".version"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #929987, background color: #fbfcf8, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".eyebrow"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.28 (foreground color: #727b69, background color: #fbfcf8, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "p[role=\"status\"]"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.01 (foreground color: #92968c, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".project-meta"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.01 (foreground color: #92968c, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".project-row-export > span"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "screen": "profile",
+    "width": 1440,
+    "violations": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.49 (foreground color: #9a9e92, background color: #f4f5ee, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".nav-label"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.02 (foreground color: #727b69, background color: #f4f5ee, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".sidebar-guidance > p:nth-child(2)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.02 (foreground color: #727b69, background color: #f4f5ee, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".sidebar-guidance > p:nth-child(3)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.13 (foreground color: #858d7c, background color: #f4f5ee, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".sidebar-bottom"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.02 (foreground color: #abb09f, background color: #f4f5ee, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".version"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #929987, background color: #fbfcf8, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".eyebrow"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.28 (foreground color: #727b69, background color: #fbfcf8, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "main > p:nth-child(3)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.76 (foreground color: #929d85, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".taste-heading > p:nth-child(1)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.76 (foreground color: #929d85, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".taste-heading > p:nth-child(3)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.28 (foreground color: #727b69, background color: #fbfcf8, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".scope-help"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "screen": "overview",
+    "width": 1440,
+    "violations": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.49 (foreground color: #9a9e92, background color: #f4f5ee, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".nav-label"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.13 (foreground color: #858d7c, background color: #f4f5ee, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".sidebar-bottom"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.02 (foreground color: #abb09f, background color: #f4f5ee, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".version"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #929987, background color: #fbfcf8, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".eyebrow"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.28 (foreground color: #727b69, background color: #fbfcf8, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "main > p:nth-child(3)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.28 (foreground color: #727b69, background color: #fbfcf8, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "p:nth-child(7)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.28 (foreground color: #727b69, background color: #fbfcf8, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "p:nth-child(11)"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "screen": "inspiration",
+    "width": 1440,
+    "violations": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.49 (foreground color: #9a9e92, background color: #f4f5ee, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".nav-label"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.13 (foreground color: #858d7c, background color: #f4f5ee, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".sidebar-bottom"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.02 (foreground color: #abb09f, background color: #f4f5ee, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".version"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #94998e, background color: #fcfdf9, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".topbar-prefix"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.95 (foreground color: #909788, background color: #fcfdf9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".save-status"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.91 (foreground color: #94998e, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".small"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #929987, background color: #fbfcf8, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".eyebrow"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.97 (foreground color: #8e9685, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".page-heading > div > p"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.39 (foreground color: #818d73, background color: #fafcf6, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".pill"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.37 (foreground color: #7c8b6a, background color: #f5f7ef, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".intro-strip > p"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.35 (foreground color: #9ca68f, background color: #f5f7ef, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "p > small"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.59 (foreground color: #97a28b, background color: #fbfcf8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".bottom-next > span"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.17 (foreground color: #a9b09d, background color: #fbfcf8, font size: 6.0pt (8px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "footer > span:nth-child(1)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.17 (foreground color: #a9b09d, background color: #fbfcf8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "footer > span:nth-child(2)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.87 (foreground color: #8e9980, background color: #fafbf6, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".connection-status"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.15 (foreground color: #a9b09e, background color: #fafbf6, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".connection-status > span:nth-child(2)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.78 (foreground color: #929b87, background color: #fafbf6, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".conversation-content > p"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.42 (foreground color: #9ca78c, background color: #fafbf6, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".context-label"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #71845b, background color: #f3f6ec, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".context-box > div"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.3 (foreground color: #9ca78d, background color: #f3f6ec, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "div > small"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.66 (foreground color: #768960, background color: #fafbf6, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".companion-message > div"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.84 (foreground color: #8f9a81, background color: #fafbf6, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".companion-message > p"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.22 (foreground color: #839571, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "button:nth-child(1)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.22 (foreground color: #839571, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".suggested-prompts > button:nth-child(2)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.22 (foreground color: #839571, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".suggested-prompts > button:nth-child(3)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.05 (foreground color: #b0b8a4, background color: #ffffff, font size: 6.0pt (8px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "form > div > span"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.1 (foreground color: #aab29e, background color: #fafbf6, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".conversation-input > p"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "screen": "foundation",
+    "width": 1440,
+    "violations": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.49 (foreground color: #9a9e92, background color: #f4f5ee, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".nav-label"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.13 (foreground color: #858d7c, background color: #f4f5ee, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".sidebar-bottom"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.02 (foreground color: #abb09f, background color: #f4f5ee, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".version"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #94998e, background color: #fcfdf9, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".topbar-prefix"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.95 (foreground color: #909788, background color: #fcfdf9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".save-status"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.91 (foreground color: #94998e, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".topbar-actions > .small.button"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #929987, background color: #fbfcf8, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".eyebrow"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.97 (foreground color: #8e9685, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".page-heading > div > p"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.39 (foreground color: #818d73, background color: #fafcf6, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".pill"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.77 (foreground color: #959b8c, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "#foundation-tab-Typography"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.77 (foreground color: #959b8c, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "#foundation-tab-Spacing"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.77 (foreground color: #959b8c, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "#foundation-tab-Radius"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.77 (foreground color: #959b8c, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "#foundation-tab-Borders"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.77 (foreground color: #959b8c, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "#foundation-tab-Shadows"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.77 (foreground color: #959b8c, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "#foundation-tab-Motion"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.77 (foreground color: #959b8c, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "#foundation-tab-Breakpoints"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.43 (foreground color: #6f7965, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".section-label > span:nth-child(1)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.32 (foreground color: #a3aa98, background color: #fbfcf8, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".mono"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.48 (foreground color: #9aa68d, background color: #fbfcf8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".muted"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.38 (foreground color: #a1a895, background color: #fbfcf8, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "h2 > span"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3 (foreground color: #8a977a, background color: #fbfcf8, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".live-label"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.65 (foreground color: #929c85, background color: #f5f7f0, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".preview-toolbar > div:nth-child(1) > button:nth-child(2)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.65 (foreground color: #929c85, background color: #f5f7f0, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "div:nth-child(1) > button:nth-child(3)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a1a992, background color: #fbfcf8, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".preview-note > span"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.53 (foreground color: #7c8b6c, background color: #fbfcf8, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".preview-note > a"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.17 (foreground color: #a9b09d, background color: #fbfcf8, font size: 6.0pt (8px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "footer > span:nth-child(1)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.17 (foreground color: #a9b09d, background color: #fbfcf8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "footer > span:nth-child(2)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.87 (foreground color: #8e9980, background color: #fafbf6, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".connection-status"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.15 (foreground color: #a9b09e, background color: #fafbf6, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".connection-status > span:nth-child(2)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.78 (foreground color: #929b87, background color: #fafbf6, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".conversation-content > p"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.42 (foreground color: #9ca78c, background color: #fafbf6, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".context-label"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #71845b, background color: #f3f6ec, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".context-box > div"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.3 (foreground color: #9ca78d, background color: #f3f6ec, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "div > small"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.66 (foreground color: #768960, background color: #fafbf6, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".companion-message > div"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.84 (foreground color: #8f9a81, background color: #fafbf6, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".companion-message > p"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.22 (foreground color: #839571, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".suggested-prompts > button:nth-child(1)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.22 (foreground color: #839571, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".suggested-prompts > button:nth-child(2)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.22 (foreground color: #839571, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".suggested-prompts > button:nth-child(3)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.05 (foreground color: #b0b8a4, background color: #ffffff, font size: 6.0pt (8px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "form > div > span"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.1 (foreground color: #aab29e, background color: #fafbf6, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".conversation-input > p"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "nodes": [
+          {
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable",
+            "target": [
+              ".preview-stage"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "screen": "components",
+    "width": 1440,
+    "violations": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.49 (foreground color: #9a9e92, background color: #f4f5ee, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".nav-label"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.13 (foreground color: #858d7c, background color: #f4f5ee, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".sidebar-bottom"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.02 (foreground color: #abb09f, background color: #f4f5ee, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".version"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #94998e, background color: #fcfdf9, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".topbar-prefix"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.95 (foreground color: #909788, background color: #fcfdf9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".save-status"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.91 (foreground color: #94998e, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".topbar-actions > .small.button"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #929987, background color: #fbfcf8, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".eyebrow"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.97 (foreground color: #8e9685, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".page-heading > div > p"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.39 (foreground color: #818d73, background color: #fafcf6, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".pill"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.77 (foreground color: #959b8c, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".foundation-tabs > button:nth-child(2)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.77 (foreground color: #959b8c, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".foundation-tabs > button:nth-child(3)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.77 (foreground color: #959b8c, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".foundation-tabs > button:nth-child(4)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.77 (foreground color: #959b8c, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "button:nth-child(5)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.77 (foreground color: #959b8c, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "button:nth-child(6)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.77 (foreground color: #959b8c, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "button:nth-child(7)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.77 (foreground color: #959b8c, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "button:nth-child(8)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.17 (foreground color: #a9b09d, background color: #fbfcf8, font size: 6.0pt (8px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "footer > span:nth-child(1)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.17 (foreground color: #a9b09d, background color: #fbfcf8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "footer > span:nth-child(2)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.87 (foreground color: #8e9980, background color: #fafbf6, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".connection-status"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.15 (foreground color: #a9b09e, background color: #fafbf6, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".connection-status > span:nth-child(2)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.78 (foreground color: #929b87, background color: #fafbf6, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".conversation-content > p"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.42 (foreground color: #9ca78c, background color: #fafbf6, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".context-label"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #71845b, background color: #f3f6ec, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".context-box > div"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.3 (foreground color: #9ca78d, background color: #f3f6ec, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "small"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.66 (foreground color: #768960, background color: #fafbf6, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".companion-message > div"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.84 (foreground color: #8f9a81, background color: #fafbf6, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".companion-message > p"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.22 (foreground color: #839571, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".suggested-prompts > button:nth-child(1)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.22 (foreground color: #839571, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".suggested-prompts > button:nth-child(2)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.22 (foreground color: #839571, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".suggested-prompts > button:nth-child(3)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.05 (foreground color: #b0b8a4, background color: #ffffff, font size: 6.0pt (8px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "form > div > span"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.1 (foreground color: #aab29e, background color: #fafbf6, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".conversation-input > p"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "screen": "patterns",
+    "width": 1440,
+    "violations": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.49 (foreground color: #9a9e92, background color: #f4f5ee, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".nav-label"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.13 (foreground color: #858d7c, background color: #f4f5ee, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".sidebar-bottom"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.02 (foreground color: #abb09f, background color: #f4f5ee, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".version"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #94998e, background color: #fcfdf9, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".topbar-prefix"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.95 (foreground color: #909788, background color: #fcfdf9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".save-status"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.91 (foreground color: #94998e, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".topbar-actions > .small.button"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #929987, background color: #fbfcf8, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".eyebrow"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.97 (foreground color: #8e9685, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".page-heading > div > p"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.39 (foreground color: #818d73, background color: #fafcf6, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".page-heading > .pill"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.38 (foreground color: #a1a895, background color: #fbfcf8, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "h2 > span"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.39 (foreground color: #818d73, background color: #fafcf6, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".section-heading > .pill"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.17 (foreground color: #a9b09d, background color: #fbfcf8, font size: 6.0pt (8px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "footer > span:nth-child(1)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.17 (foreground color: #a9b09d, background color: #fbfcf8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "footer > span:nth-child(2)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.87 (foreground color: #8e9980, background color: #fafbf6, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".connection-status"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.15 (foreground color: #a9b09e, background color: #fafbf6, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".connection-status > span:nth-child(2)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.78 (foreground color: #929b87, background color: #fafbf6, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".conversation-content > p"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.42 (foreground color: #9ca78c, background color: #fafbf6, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".context-label"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #71845b, background color: #f3f6ec, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".context-box > div"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.3 (foreground color: #9ca78d, background color: #f3f6ec, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "small"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.66 (foreground color: #768960, background color: #fafbf6, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".companion-message > div"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.84 (foreground color: #8f9a81, background color: #fafbf6, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".companion-message > p"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.22 (foreground color: #839571, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".suggested-prompts > button:nth-child(1)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.22 (foreground color: #839571, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".suggested-prompts > button:nth-child(2)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.22 (foreground color: #839571, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".suggested-prompts > button:nth-child(3)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.05 (foreground color: #b0b8a4, background color: #ffffff, font size: 6.0pt (8px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "form > div > span"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.1 (foreground color: #aab29e, background color: #fafbf6, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".conversation-input > p"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "screen": "preview",
+    "width": 1440,
+    "violations": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.49 (foreground color: #9a9e92, background color: #f4f5ee, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".nav-label"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.13 (foreground color: #858d7c, background color: #f4f5ee, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".sidebar-bottom"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.02 (foreground color: #abb09f, background color: #f4f5ee, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".version"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #94998e, background color: #fcfdf9, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".topbar-prefix"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.95 (foreground color: #909788, background color: #fcfdf9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".save-status"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.91 (foreground color: #94998e, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".small"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #929987, background color: #fbfcf8, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".eyebrow"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.97 (foreground color: #8e9685, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".page-heading > div > p"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.39 (foreground color: #818d73, background color: #fafcf6, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".pill"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.37 (foreground color: #7c8b6a, background color: #f5f7ef, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".intro-strip > p"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.35 (foreground color: #9ca68f, background color: #f5f7ef, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "p > small"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.65 (foreground color: #929c85, background color: #f5f7f0, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".preview-toolbar > div:nth-child(1) > button:nth-child(2)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.65 (foreground color: #929c85, background color: #f5f7f0, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "div:nth-child(1) > button:nth-child(3)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.39 (foreground color: #a0a892, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".range-control:nth-child(1) > span > strong > small"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.58 (foreground color: #99a288, background color: #fbfcf8, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".range-control:nth-child(1) > div > small:nth-child(1)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.58 (foreground color: #99a288, background color: #fbfcf8, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".range-control:nth-child(1) > div > small:nth-child(2)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.39 (foreground color: #a0a892, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".range-control:nth-child(2) > span > strong > small"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.58 (foreground color: #99a288, background color: #fbfcf8, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".range-control:nth-child(2) > div > small:nth-child(1)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.58 (foreground color: #99a288, background color: #fbfcf8, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".range-control:nth-child(2) > div > small:nth-child(2)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.17 (foreground color: #a9b09d, background color: #fbfcf8, font size: 6.0pt (8px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "footer > span:nth-child(1)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.17 (foreground color: #a9b09d, background color: #fbfcf8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "footer > span:nth-child(2)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.87 (foreground color: #8e9980, background color: #fafbf6, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".connection-status"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.15 (foreground color: #a9b09e, background color: #fafbf6, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".connection-status > span:nth-child(2)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.78 (foreground color: #929b87, background color: #fafbf6, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".conversation-content > p"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.42 (foreground color: #9ca78c, background color: #fafbf6, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".context-label"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #71845b, background color: #f3f6ec, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".context-box > div"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.3 (foreground color: #9ca78d, background color: #f3f6ec, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".context-box > div > small"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.66 (foreground color: #768960, background color: #fafbf6, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".companion-message > div"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.84 (foreground color: #8f9a81, background color: #fafbf6, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".companion-message > p"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.22 (foreground color: #839571, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".suggested-prompts > button:nth-child(1)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.22 (foreground color: #839571, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".suggested-prompts > button:nth-child(2)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.22 (foreground color: #839571, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".suggested-prompts > button:nth-child(3)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.05 (foreground color: #b0b8a4, background color: #ffffff, font size: 6.0pt (8px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "form > div > span"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.1 (foreground color: #aab29e, background color: #fafbf6, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".conversation-input > p"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "nodes": [
+          {
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable",
+            "target": [
+              ".preview-stage"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "screen": "review",
+    "width": 1440,
+    "violations": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.49 (foreground color: #9a9e92, background color: #f4f5ee, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".nav-label"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.13 (foreground color: #858d7c, background color: #f4f5ee, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".sidebar-bottom"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.02 (foreground color: #abb09f, background color: #f4f5ee, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".version"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #94998e, background color: #fcfdf9, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".topbar-prefix"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.95 (foreground color: #909788, background color: #fcfdf9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".save-status"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.91 (foreground color: #94998e, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".small"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #929987, background color: #fbfcf8, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".eyebrow"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.97 (foreground color: #8e9685, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".page-heading > div > p"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.39 (foreground color: #818d73, background color: #fafcf6, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".pill"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.17 (foreground color: #a9b09d, background color: #fbfcf8, font size: 6.0pt (8px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "footer > span:nth-child(1)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.17 (foreground color: #a9b09d, background color: #fbfcf8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "footer > span:nth-child(2)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.87 (foreground color: #8e9980, background color: #fafbf6, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".connection-status"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.15 (foreground color: #a9b09e, background color: #fafbf6, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".connection-status > span:nth-child(2)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.78 (foreground color: #929b87, background color: #fafbf6, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".conversation-content > p"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.42 (foreground color: #9ca78c, background color: #fafbf6, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".context-label"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #71845b, background color: #f3f6ec, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".context-box > div"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.3 (foreground color: #9ca78d, background color: #f3f6ec, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "small"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.66 (foreground color: #768960, background color: #fafbf6, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".companion-message > div"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.84 (foreground color: #8f9a81, background color: #fafbf6, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".companion-message > p"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.22 (foreground color: #839571, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "button:nth-child(1)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.22 (foreground color: #839571, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".suggested-prompts > button:nth-child(2)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.22 (foreground color: #839571, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "button:nth-child(3)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.05 (foreground color: #b0b8a4, background color: #ffffff, font size: 6.0pt (8px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "form > div > span"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.1 (foreground color: #aab29e, background color: #fafbf6, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".conversation-input > p"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "screen": "export",
+    "width": 1440,
+    "violations": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.49 (foreground color: #9a9e92, background color: #f4f5ee, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".nav-label"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.13 (foreground color: #858d7c, background color: #f4f5ee, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".sidebar-bottom"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.02 (foreground color: #abb09f, background color: #f4f5ee, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".version"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #94998e, background color: #fcfdf9, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".topbar-prefix"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.95 (foreground color: #909788, background color: #fcfdf9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".save-status"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.91 (foreground color: #94998e, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".small"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #929987, background color: #fbfcf8, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".eyebrow"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.97 (foreground color: #8e9685, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".page-heading > div > p"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.39 (foreground color: #818d73, background color: #fafcf6, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".page-heading > .pill"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.38 (foreground color: #95a285, background color: #eef3e6, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".export-banner > div > p"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.39 (foreground color: #818d73, background color: #fafcf6, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".export-banner > .pill"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.31 (foreground color: #9ca98e, background color: #f6f8f0, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".code-preview > div > span:nth-child(2)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.7 (foreground color: #748566, background color: #f6f8f0, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "pre"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.48 (foreground color: #9aa68d, background color: #fbfcf8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".muted"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.17 (foreground color: #a9b09d, background color: #fbfcf8, font size: 6.0pt (8px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "footer > span:nth-child(1)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.17 (foreground color: #a9b09d, background color: #fbfcf8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "footer > span:nth-child(2)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.87 (foreground color: #8e9980, background color: #fafbf6, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".connection-status"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.15 (foreground color: #a9b09e, background color: #fafbf6, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".connection-status > span:nth-child(2)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.78 (foreground color: #929b87, background color: #fafbf6, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".conversation-content > p"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.42 (foreground color: #9ca78c, background color: #fafbf6, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".context-label"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #71845b, background color: #f3f6ec, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".context-box > div"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.3 (foreground color: #9ca78d, background color: #f3f6ec, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "small"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.66 (foreground color: #768960, background color: #fafbf6, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".companion-message > div"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.84 (foreground color: #8f9a81, background color: #fafbf6, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".companion-message > p"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.22 (foreground color: #839571, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "button:nth-child(1)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.22 (foreground color: #839571, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".suggested-prompts > button:nth-child(2)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.22 (foreground color: #839571, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".suggested-prompts > button:nth-child(3)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.05 (foreground color: #b0b8a4, background color: #ffffff, font size: 6.0pt (8px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "form > div > span"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.1 (foreground color: #aab29e, background color: #fafbf6, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".conversation-input > p"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "nodes": [
+          {
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable",
+            "target": [
+              "pre"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "screen": "projects",
+    "width": 390,
+    "violations": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #929987, background color: #fbfcf8, font size: 6.0pt (8px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".eyebrow"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.28 (foreground color: #727b69, background color: #fbfcf8, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "p[role=\"status\"]"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.01 (foreground color: #92968c, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".project-meta"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.01 (foreground color: #92968c, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".project-row-export > span"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "screen": "profile",
+    "width": 390,
+    "violations": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #929987, background color: #fbfcf8, font size: 6.0pt (8px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".eyebrow"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.28 (foreground color: #727b69, background color: #fbfcf8, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "main > p:nth-child(3)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.76 (foreground color: #929d85, background color: #fbfcf8, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".taste-heading > p:nth-child(1)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.76 (foreground color: #929d85, background color: #fbfcf8, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".taste-heading > p:nth-child(3)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.28 (foreground color: #727b69, background color: #fbfcf8, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".scope-help"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "screen": "overview",
+    "width": 390,
+    "violations": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #929987, background color: #fbfcf8, font size: 6.0pt (8px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".eyebrow"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.28 (foreground color: #727b69, background color: #fbfcf8, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "main > p:nth-child(3)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.28 (foreground color: #727b69, background color: #fbfcf8, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "p:nth-child(7)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.28 (foreground color: #727b69, background color: #fbfcf8, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "p:nth-child(11)"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "screen": "inspiration",
+    "width": 390,
+    "violations": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #94998e, background color: #fcfdf9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".topbar-prefix"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.91 (foreground color: #94998e, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".small"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #929987, background color: #fbfcf8, font size: 6.0pt (8px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".eyebrow"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.97 (foreground color: #8e9685, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".page-heading > div > p"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.37 (foreground color: #7c8b6a, background color: #f5f7ef, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".intro-strip > p"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.35 (foreground color: #9ca68f, background color: #f5f7ef, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "small"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.59 (foreground color: #97a28b, background color: #fbfcf8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".bottom-next > span"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.17 (foreground color: #a9b09d, background color: #fbfcf8, font size: 5.3pt (7px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "footer > span:nth-child(1)"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "screen": "foundation",
+    "width": 390,
+    "violations": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #94998e, background color: #fcfdf9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".topbar-prefix"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.91 (foreground color: #94998e, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".topbar-actions > .small.button"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #929987, background color: #fbfcf8, font size: 6.0pt (8px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".eyebrow"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.97 (foreground color: #8e9685, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".page-heading > div > p"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.77 (foreground color: #959b8c, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "#foundation-tab-Typography"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.77 (foreground color: #959b8c, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "#foundation-tab-Spacing"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.77 (foreground color: #959b8c, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "#foundation-tab-Radius"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.77 (foreground color: #959b8c, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "#foundation-tab-Borders"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.43 (foreground color: #6f7965, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".section-label > span:nth-child(1)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.48 (foreground color: #9aa68d, background color: #fbfcf8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".muted"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.38 (foreground color: #a1a895, background color: #fbfcf8, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "h2 > span"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3 (foreground color: #8a977a, background color: #fbfcf8, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".live-label"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.65 (foreground color: #929c85, background color: #f5f7f0, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".preview-toolbar > div:nth-child(1) > button:nth-child(2)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.65 (foreground color: #929c85, background color: #f5f7f0, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "div:nth-child(1) > button:nth-child(3)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.53 (foreground color: #7c8b6c, background color: #fbfcf8, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".preview-note > a"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.17 (foreground color: #a9b09d, background color: #fbfcf8, font size: 5.3pt (7px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "footer > span:nth-child(1)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "nodes": [
+          {
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable",
+            "target": [
+              ".preview-stage"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "screen": "components",
+    "width": 390,
+    "violations": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #94998e, background color: #fcfdf9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".topbar-prefix"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.91 (foreground color: #94998e, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".topbar-actions > .small.button"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #929987, background color: #fbfcf8, font size: 6.0pt (8px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".eyebrow"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.97 (foreground color: #8e9685, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".page-heading > div > p"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.77 (foreground color: #959b8c, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".foundation-tabs > button:nth-child(2)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.77 (foreground color: #959b8c, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "button:nth-child(3)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.77 (foreground color: #959b8c, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".foundation-tabs > button:nth-child(4)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.77 (foreground color: #959b8c, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "button:nth-child(5)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.77 (foreground color: #959b8c, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "button:nth-child(6)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.17 (foreground color: #a9b09d, background color: #fbfcf8, font size: 5.3pt (7px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "footer > span:nth-child(1)"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "screen": "patterns",
+    "width": 390,
+    "violations": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #94998e, background color: #fcfdf9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".topbar-prefix"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.91 (foreground color: #94998e, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".topbar-actions > .small.button"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #929987, background color: #fbfcf8, font size: 6.0pt (8px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".eyebrow"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.97 (foreground color: #8e9685, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".page-heading > div > p"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.38 (foreground color: #a1a895, background color: #fbfcf8, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "h2 > span"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.39 (foreground color: #818d73, background color: #fafcf6, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".section-heading > .pill"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.17 (foreground color: #a9b09d, background color: #fbfcf8, font size: 5.3pt (7px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "footer > span:nth-child(1)"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "screen": "preview",
+    "width": 390,
+    "violations": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #94998e, background color: #fcfdf9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".topbar-prefix"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.91 (foreground color: #94998e, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".small"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #929987, background color: #fbfcf8, font size: 6.0pt (8px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".eyebrow"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.97 (foreground color: #8e9685, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".page-heading > div > p"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.37 (foreground color: #7c8b6a, background color: #f5f7ef, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".intro-strip > p"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.35 (foreground color: #9ca68f, background color: #f5f7ef, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "p > small"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.65 (foreground color: #929c85, background color: #f5f7f0, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".preview-toolbar > div:nth-child(1) > button:nth-child(2)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.65 (foreground color: #929c85, background color: #f5f7f0, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "div:nth-child(1) > button:nth-child(3)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.39 (foreground color: #a0a892, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".range-control:nth-child(1) > span > strong > small"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.58 (foreground color: #99a288, background color: #fbfcf8, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".range-control:nth-child(1) > div > small:nth-child(1)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.58 (foreground color: #99a288, background color: #fbfcf8, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".range-control:nth-child(1) > div > small:nth-child(2)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.39 (foreground color: #a0a892, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".range-control:nth-child(2) > span > strong > small"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.58 (foreground color: #99a288, background color: #fbfcf8, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".range-control:nth-child(2) > div > small:nth-child(1)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.58 (foreground color: #99a288, background color: #fbfcf8, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".range-control:nth-child(2) > div > small:nth-child(2)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.17 (foreground color: #a9b09d, background color: #fbfcf8, font size: 5.3pt (7px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "footer > span:nth-child(1)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "nodes": [
+          {
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable",
+            "target": [
+              ".preview-stage"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "screen": "review",
+    "width": 390,
+    "violations": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #94998e, background color: #fcfdf9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".topbar-prefix"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.91 (foreground color: #94998e, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".small"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #929987, background color: #fbfcf8, font size: 6.0pt (8px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".eyebrow"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.97 (foreground color: #8e9685, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".page-heading > div > p"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.17 (foreground color: #a9b09d, background color: #fbfcf8, font size: 5.3pt (7px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "footer > span:nth-child(1)"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "screen": "export",
+    "width": 390,
+    "violations": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #94998e, background color: #fcfdf9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".topbar-prefix"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.91 (foreground color: #94998e, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".small"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #929987, background color: #fbfcf8, font size: 6.0pt (8px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".eyebrow"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.97 (foreground color: #8e9685, background color: #fbfcf8, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".page-heading > div > p"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.38 (foreground color: #95a285, background color: #eef3e6, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".export-banner > div > p"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.39 (foreground color: #818d73, background color: #fafcf6, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".export-banner > .pill"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.31 (foreground color: #9ca98e, background color: #f6f8f0, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".code-preview > div > span:nth-child(2)"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.7 (foreground color: #748566, background color: #f6f8f0, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "pre"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.48 (foreground color: #9aa68d, background color: #fbfcf8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              ".muted"
+            ]
+          },
+          {
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.17 (foreground color: #a9b09d, background color: #fbfcf8, font size: 5.3pt (7px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "target": [
+              "footer > span:nth-child(1)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "nodes": [
+          {
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable",
+            "target": [
+              "pre"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
